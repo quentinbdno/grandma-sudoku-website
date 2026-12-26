@@ -1,104 +1,146 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="fr">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Politique de confidentialite – Mamie Sudoku</title>
-  <meta name="description" content="Politique de confidentialité de l'application Grandma Sudoku (Mamie Sudoku). L'application ne collecte aucune donnée personnelle." />
-  <link rel="stylesheet" href="css/style.css" />
-  <link rel="icon" href="img/icon.png" type="image/png" />
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Politique de confidentialité – Data Templar</title>
+  <meta name="description" content="Données locales, intelligence artificielle, suppression et contact pour Mamie Sudoku et Aide mots croisés de mami sur Android.">
+  <link rel="icon" href="img/marque.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-
-  <a class="skip-link" href="#main-content">Aller au contenu principal</a>
-
-  <!-- ===== HERO ===== -->
-  <header class="site-header" role="banner">
-    <div class="container">
-      <div class="app-icon" role="img" aria-label="Icône de l'application Mamie Sudoku">
-        <img src="img/icon.png" alt="Icône Mamie Sudoku" />
-      </div>
-      <h1>Politique de confidentialite</h1>
-      <p class="header-subtitle">Mamie Sudoku · Grandma Sudoku</p>
+  <a class="skip" href="#main-content">Aller au contenu principal</a>
+  <header>
+    <div class="wrap bar">
+      <a class="brand" href="index.html"><img src="img/marque.svg" alt="" width="40" height="40">Data Templar</a>
+      <nav aria-label="Navigation principale">
+        <a href="index.html#applications">Nos applications</a>
+        <a href="index.html#engagement">Nos engagements</a>
+        <a href="privacy.html" aria-current="page">Confidentialité</a>
+        <a href="privacy.html#contact">Contact</a>
+      </nav>
     </div>
   </header>
-
-  <!-- ===== NAV ===== -->
-  <nav class="site-nav" aria-label="Navigation principale">
-    <div class="container">
-      <a href="index.html">À propos de l'application</a>
-      <a href="privacy.html" class="active">Politique de données</a>
+  <main id="main-content" class="wrap policy">
+    <div class="hero">
+      <h1 id="privacy-title">Politique de confidentialité</h1>
+      <p>Dernière mise à jour le <time datetime="2026-12-26">26 décembre 2026</time></p>
     </div>
-  </nav>
-
-  <!-- ===== MAIN ===== -->
-  <main id="main-content">
-    <div class="container">
-      <section aria-labelledby="privacy-title">
-        <h2 class="section-title" id="privacy-title">Politique de confidentialite</h2>
-
-        <div class="policy-content">
-
-          <p class="policy-meta">Derniere mise a jour: 21 avril 2026</p>
-
-          <p>Cette politique de confidentialite s'applique a l'application Grandma Sudoku, egalement presentee en francais sous le nom Mamie Sudoku.</p>
-
-          <h2>Responsable</h2>
-          <p>Le responsable de l'application est l'editeur indique sur la fiche Google Play de l'application.</p>
-
-          <h2>Donnees collectees</h2>
-          <p>L'application ne collecte pas de donnees personnelles.</p>
-          <p>L'application ne cree pas de compte utilisateur.</p>
-          <p>L'application n'envoie pas d'informations personnelles, de donnees d'usage ou de donnees de jeu a des serveurs distants.</p>
-          <p>L'application n'integre pas de SDK publicitaire, d'outil de tracking ni de solution d'analytics tierce.</p>
-
-          <h2>Donnees stockees localement sur l'appareil</h2>
-          <p>Afin de permettre le bon fonctionnement du jeu, l'application enregistre uniquement des donnees localement sur l'appareil de l'utilisateur.</p>
-          <p>Ces donnees peuvent inclure:</p>
-          <ul>
-            <li>la progression des parties</li>
-            <li>l'historique des parties</li>
-            <li>le niveau de difficulte choisi</li>
-            <li>les preferences de l'application, comme certains reglages d'affichage ou de confort de jeu</li>
-          </ul>
-          <p>Ces donnees restent sur l'appareil et ne sont pas transmises a l'editeur.</p>
-
-          <h2>Partage des donnees</h2>
-          <p>L'application ne vend, ne loue et ne partage pas de donnees personnelles avec des tiers.</p>
-
-          <h2>Securite</h2>
-          <p>L'application fonctionne localement sur l'appareil. Les informations de partie et les reglages ne sont pas transmis a un serveur de l'editeur.</p>
-
-          <h2>Enfants</h2>
-          <p>L'application est un jeu de logique simple et ne collecte pas sciemment de donnees personnelles concernant les enfants ou les adultes.</p>
-
-          <h2>Modifications de cette politique</h2>
-          <p>Si les pratiques de l'application en matiere de donnees changent, cette politique de confidentialite sera mise a jour avant ou au moment de la mise en ligne de ces changements.</p>
-
-          <h2>Contact</h2>
-          <p>Pour toute question relative a la confidentialite, merci d'utiliser l'adresse de contact indiquee sur la fiche Google Play de l'application.</p>
-
-        </div>
+    <div class="paper">
+      <nav id="sommaire" aria-labelledby="sommaire-titre">
+        <h2 id="sommaire-titre">Sommaire</h2>
+        <ol>
+          <li><a href="#champ">Présentation et champ d’application</a></li>
+          <li><a href="#responsable">Responsable de la publication et coordonnées</a></li>
+          <li><a href="#engagements">Engagements communs aux deux applications</a></li>
+          <li><a href="#mamie-sudoku">Données traitées par Mamie Sudoku</a></li>
+          <li><a href="#mots-croises">Données traitées par Aide mots croisés de mami</a></li>
+          <li><a href="#intelligence-artificielle">Fonctionnement de l’intelligence artificielle embarquée</a></li>
+          <li><a href="#stockage">Stockage et durée de conservation</a></li>
+          <li><a href="#suppression">Suppression des données</a></li>
+          <li><a href="#partage">Partage des données avec des tiers</a></li>
+          <li><a href="#securite">Sécurité des données</a></li>
+          <li><a href="#mineurs">Protection des mineurs</a></li>
+          <li><a href="#droits">Droits des utilisateurs</a></li>
+          <li><a href="#modifications">Modifications de la politique</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ol>
+      </nav>
+      <section id="champ">
+        <h2>Présentation et champ d’application</h2>
+        <p>Cette politique décrit comment les deux applications Android de Data Templar utilisent vos données.</p>
+        <ul>
+          <li><a href="#mamie-sudoku">Mamie Sudoku</a> (<span lang="en">Grandma Sudoku</span>)<br><code>com.datatemplar.sudokuapp</code></li>
+          <li><a href="#mots-croises">Aide mots croisés de mami</a> (<span lang="en">Grandma helper crossword</span>, « Les Mots de Mamie » sur les visuels)<br><code>com.datatemplar.aidemamie</code></li>
+        </ul>
+        <h3>Quand vous consultez ce site</h3>
+        <p>Ces pages ne déposent pas de cookies et n’intègrent ni publicité, ni traceur, ni mesure d’audience. L’hébergeur <a href="https://docs.github.com/fr/pages/getting-started-with-github-pages/what-is-github-pages">GitHub Pages</a> enregistre l’adresse IP des visiteurs à des fins de sécurité. Cette opération concerne la visite du site. Elle ne donne pas accès à vos parties ou à vos recherches dans les applications.</p>
+      </section>
+      <section id="responsable">
+        <h2>Responsable de la publication et coordonnées</h2>
+        <p><strong>Data Templar</strong> édite les deux applications et publie ce site. Pour vos questions de confidentialité, écrivez à <a href="mailto:dev@datatemplar.fr?subject=Confidentialit%C3%A9">dev@datatemplar.fr</a>.</p>
+      </section>
+      <section id="engagements">
+        <h2>Engagements communs aux deux applications</h2>
+        <p>Après installation, les deux applications fonctionnent hors ligne, sans compte utilisateur. Elles ne collectent pas de données personnelles et n’envoient aucune information personnelle, donnée d’usage, partie ou recherche à un serveur distant.</p>
+        <p>Elles n’intègrent ni publicité, ni kit de développement publicitaire (SDK), ni suivi comportemental, ni outil d’analyse d’audience.</p>
+      </section>
+      <section id="mamie-sudoku">
+        <h2>Données traitées par Mamie Sudoku</h2>
+        <p>Pour vous permettre de reprendre le jeu et de retrouver vos réglages, Mamie Sudoku enregistre sur votre appareil les éléments suivants.</p>
+        <ul>
+          <li>La progression de la partie en cours.</li>
+          <li>L’historique des parties terminées ou abandonnées.</li>
+          <li>Le niveau de difficulté choisi pour chaque grille.</li>
+          <li>Vos préférences de jeu et d’affichage, comme le thème, le contraste et la taille des boutons.</li>
+        </ul>
+        <p>Le jeu ne transmet pas ces informations à Data Templar. Android peut les inclure dans une <a href="#stockage">sauvegarde système</a> selon vos réglages.</p>
+        <a class="back" href="#sommaire">Revenir au sommaire</a>
+      </section>
+      <section id="mots-croises">
+        <h2>Données traitées par Aide mots croisés de mami</h2>
+        <p>Pour suggérer un mot, l’application utilise la définition en français et, si vous les indiquez, le nombre de lettres, les lettres connues et la position des lettres manquantes. Un point d’interrogation représente chaque case vide.</p>
+        <p>La version avec intelligence artificielle embarquée ne demande pas l’autorisation d’accéder à Internet. Elle n’accède ni au microphone, ni aux contacts, ni aux photos, ni à votre position géographique. Elle n’envoie ni les définitions ni les résultats à un serveur et ne conserve aucun historique permanent des recherches.</p>
+      </section>
+      <section id="intelligence-artificielle">
+        <h2>Fonctionnement de l’intelligence artificielle embarquée</h2>
+        <p>Seule l’application de mots croisés utilise une intelligence artificielle (IA). Google Play fournit le modèle <strong>Qwen3.5 2B</strong> avec l’application dans une version compacte dite « quantifiée ». Le téléchargement sert à installer le logiciel et son modèle. Il ne transmet aucune recherche à un service d’IA.</p>
+        <p>Au premier lancement, l’application copie le modèle dans son espace privé. Votre téléphone ou votre tablette effectue ensuite tous les calculs, sans appeler de service d’IA distant (API). Le fournisseur du modèle ne reçoit ni vos recherches ni les suggestions. Vos saisies ne servent pas à entraîner le modèle.</p>
+        <p><strong>Une suggestion peut être fausse.</strong> Le modèle peut même inventer un mot. Vérifiez la réponse à l’aide des autres lettres de votre grille.</p>
+        <a class="back" href="#sommaire">Revenir au sommaire</a>
+      </section>
+      <section id="stockage">
+        <h2>Stockage et durée de conservation</h2>
+        <p><strong>Sudoku.</strong> Les données locales restent disponibles jusqu’à leur remplacement, à l’effacement du stockage ou à la désinstallation. Selon votre configuration, Android peut sauvegarder la base de données et certaines préférences dans le cloud ou les transférer vers un autre appareil. Data Templar n’a pas accès à ces copies. Consultez les <a href="https://developer.android.com/identity/data/autobackup?hl=fr">règles de sauvegarde Android</a> et les réglages de votre appareil.</p>
+        <p><strong>Mots croisés.</strong> Les champs et la suggestion servent à la recherche en cours. Android peut conserver temporairement les champs pour rétablir l’écran lorsque vous revenez dans l’application. Le modèle reste dans l’espace privé de l’application jusqu’à l’effacement du stockage ou à la désinstallation.</p>
+      </section>
+      <section id="suppression">
+        <h2>Suppression des données</h2>
+        <p>Dans les mots croisés, appuyez sur <strong>« Tout effacer »</strong> pour vider les champs et retirer la suggestion affichée.</p>
+        <p>Pour effacer toutes les données locales de l’une des applications, ouvrez les paramètres Android, choisissez « Applications », puis l’application concernée, « Stockage » et « Effacer les données » ou « Effacer le stockage ». Les intitulés varient selon l’appareil. Pour Mamie Sudoku, cette action efface aussi les parties et les réglages.</p>
+        <p>La désinstallation supprime les fichiers locaux de l’application, y compris le modèle pour les mots croisés. Pour gérer d’éventuelles sauvegardes de Sudoku que le système pourrait restaurer, consultez aussi les paramètres de sauvegarde Android.</p>
+      </section>
+      <section id="partage">
+        <h2>Partage des données avec des tiers</h2>
+        <p>Les applications ne vendent, ne louent et ne partagent aucune donnée personnelle avec des tiers. Google Play gère la distribution des applications. Lorsque vous ouvrez une fiche sur Google Play, les <a href="https://policies.google.com/privacy?hl=fr">règles de confidentialité de Google</a> s’appliquent à votre visite.</p>
+        <a class="back" href="#sommaire">Revenir au sommaire</a>
+      </section>
+      <section id="securite">
+        <h2>Sécurité des données</h2>
+        <p>Les applications utilisent le stockage privé prévu par Android. Les calculs se font sur l’appareil et Data Templar ne tient aucune base distante de vos parties ou de vos recherches. Pour limiter l’accès aux informations visibles à l’écran, verrouillez votre appareil et évitez d’inscrire des données sensibles dans les définitions.</p>
+      </section>
+      <section id="mineurs">
+        <h2>Protection des mineurs</h2>
+        <p>Les deux applications s’utilisent sans renseigner son nom, son âge ou son adresse électronique. Elles ne recueillent sciemment aucune donnée personnelle concernant les enfants ou les adultes. Un parent ou représentant légal peut <a href="#contact">nous contacter</a> en cas de question.</p>
+      </section>
+      <section id="droits">
+        <h2>Droits des utilisateurs</h2>
+        <p>Vous pouvez consulter vos parties, modifier vos préférences ou corriger une définition directement dans l’application. Vous pouvez aussi <a href="#suppression">effacer les données locales</a>. Data Templar ne peut pas les consulter ni les effacer à distance.</p>
+        <p>Pour toute demande d’accès, de rectification ou de suppression concernant des informations que vous nous avez communiquées, par exemple par courriel, utilisez le contact ci-dessous.</p>
+      </section>
+      <section id="modifications">
+        <h2>Modifications de la politique</h2>
+        <p>Si nos pratiques changent, nous mettrons à jour cette page avant ou au moment de la mise en ligne des changements. La date en haut de page indique la dernière révision.</p>
+      </section>
+      <section id="contact">
+        <h2>Contact</h2>
+        <p>Pour toute question de confidentialité, écrivez à <strong>Data Templar</strong> en précisant le nom de l’application concernée. Évitez de joindre des données sensibles.</p>
+        <p><a href="mailto:dev@datatemplar.fr?subject=Confidentialit%C3%A9">dev@datatemplar.fr</a></p>
+        <p>Si vous nous écrivez, nous recevons votre adresse électronique et le contenu de votre message pour pouvoir vous répondre. L’application ne joint automatiquement aucune partie ni aucune recherche.</p>
+        <a class="back" href="#sommaire">Revenir au sommaire</a>
       </section>
     </div>
   </main>
-
-  <!-- ===== FOOTER ===== -->
-  <footer class="site-footer" role="contentinfo">
-    <div class="container">
-      <p>
-        <strong style="color:#e8dcff;">Mamie Sudoku / Grandma Sudoku</strong>
-      </p>
-      <p>
-        <a href="index.html">Présentation de l'application</a>
-        &nbsp;·&nbsp;
-        <a href="https://play.google.com/store" rel="noopener noreferrer">Google Play</a>
-      </p>
-      <p style="margin-top: 0.8rem; font-size: 0.82rem; opacity: 0.65;">
-        Application Android · Aucune donnée collectée · Tout reste sur votre appareil
-      </p>
+  <footer>
+    <div class="wrap bar">
+      <strong>Data Templar</strong>
+      <nav aria-label="Pied de page">
+        <a href="index.html">Accueil</a>
+        <a href="privacy.html">Politique de confidentialité</a>
+        <a href="privacy.html#contact">Contact</a>
+        <a href="https://play.google.com/store">Google Play</a>
+      </nav>
     </div>
   </footer>
-
 </body>
 </html>

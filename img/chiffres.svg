@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 170 170">
+  <g fill="#e892b8" transform="translate(30 104)"><path d="M0-12Q2-2 12 0Q2 2 0 12Q-2 2-12 0Q-2-2 0-12Z"/></g>
+  <g fill="#a179d4" transform="translate(145 73) scale(.8)"><path d="M0-12Q2-2 12 0Q2 2 0 12Q-2 2-12 0Q-2-2 0-12Z"/></g>
+  <g fill="#efb13e" transform="translate(98 22) scale(.68)"><path d="M0-12Q2-2 12 0Q2 2 0 12Q-2 2-12 0Q-2-2 0-12Z"/></g>
+  <circle cx="60" cy="145" r="3" fill="#ae8ee0"/>
+  <circle cx="14" cy="36" r="3" fill="#ae8ee0"/>
+  <g transform="translate(63 55) rotate(-15) scale(1)">
+    <rect x="-30" y="-25" width="60" height="60" rx="11" fill="#c8b1e6"/>
+    <rect x="-30" y="-30" width="60" height="60" rx="11" fill="#fff" stroke="#c8b1e6" stroke-width="1.5"/>
+    <text text-anchor="middle" y="14" font-family="Georgia, serif" font-weight="bold" font-size="41" fill="#754aa6">5</text>
+  </g>
+  <g transform="translate(106 111) rotate(12) scale(0.91)">
+    <rect x="-30" y="-25" width="60" height="60" rx="11" fill="#b997e5"/>
+    <rect x="-30" y="-30" width="60" height="60" rx="11" fill="#d7c1fa" stroke="#b997e5" stroke-width="1.5"/>
+    <text text-anchor="middle" y="14" font-family="Georgia, serif" font-weight="bold" font-size="41" fill="#5f3b92">8</text>
+  </g>
+</svg>
