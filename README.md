@@ -1,4 +1,4 @@
-# Applications Android de Data Templar
+# Sudoku et mots croisés sur Android
 
 Site statique en français de [Mamie Sudoku](https://play.google.com/store/apps/details?id=com.datatemplar.sudokuapp) (`com.datatemplar.sudokuapp`) et d’Aide mots croisés de mami (`com.datatemplar.aidemamie`).
 
