@@ -1,6 +1,6 @@
 # Sudoku et mots croisés sur Android
 
-Site statique en français de [Mamie Sudoku](https://play.google.com/store/apps/details?id=com.datatemplar.sudokuapp) (`com.datatemplar.sudokuapp`) et d’Aide mots croisés de mami (`com.datatemplar.aidemamie`).
+Site statique en français de [Mamie Sudoku](https://play.google.com/store/apps/details?id=com.datatemplar.sudokuapp) (`com.datatemplar.sudokuapp`) et de l’application Les Mots de Mamie (`com.datatemplar.aidemamie`).
 
 - [Accueil](https://quentinbdno.github.io/grandma-sudoku-website/)
 - [Politique de confidentialité commune](https://quentinbdno.github.io/grandma-sudoku-website/privacy.html)
@@ -30,10 +30,10 @@ Ouvrir ensuite <http://127.0.0.1:8000/grandma-sudoku-website/>. Le serveur local
 
 ## Avant diffusion
 
-- Comparer le nom affiché, les captures « Les Mots de Mamie » avec la mention « Essai hors ligne » et la version réellement distribuée. La politique décrit la variante IA hors ligne, distincte de l’ancienne variante à dictionnaire et microphone.
+- Comparer le nom affiché et les captures « Les Mots de Mamie » avec la version distribuée. Les captures montrent la version d’essai. La [politique de confidentialité des mots croisés](https://quentinbdno.github.io/grandma-sudoku-website/privacy.html#mots-croises) décrit la version légère avec dictionnaire intégré et modèles facultatifs téléchargés depuis Hugging Face.
 - Ajouter le lien Google Play des mots croisés une fois la fiche publique et vérifiée.
 - Vérifier le contact de confidentialité, les pratiques de conservation des courriels et les paramètres de sauvegarde Android de Mamie Sudoku à chaque changement.
 - Vérifier dans chacune des applications et dans chaque fiche Play Console la présence de la politique ou de son lien intégral. Renseigner séparément les deux formulaires « Sécurité des données » en tenant compte des versions distribuées et de leurs bibliothèques.
 - Après publication sur GitHub Pages, vérifier la politique en navigation privée, sans authentification ni restriction géographique. Mettre à jour la date de révision lorsque le texte change.
 
-Références consultées le 26 décembre 2026 · [Données utilisateur](https://support.google.com/googleplay/android-developer/answer/10144311?hl=fr) · [Sécurité des données](https://support.google.com/googleplay/android-developer/answer/10787469?hl=fr) · [Sauvegarde Android](https://developer.android.com/identity/data/autobackup?hl=fr).
+Références consultées le 30 décembre 2026 · [Données utilisateur](https://support.google.com/googleplay/android-developer/answer/10144311?hl=fr) · [Sécurité des données](https://support.google.com/googleplay/android-developer/answer/10787469?hl=fr) · [Hugging Face](https://huggingface.co/privacy) · [Sauvegarde Android](https://developer.android.com/identity/data/autobackup?hl=fr).
